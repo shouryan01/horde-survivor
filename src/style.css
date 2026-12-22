@@ -1,0 +1,24 @@
+:root {
+  font-family: Arial, sans-serif;
+  color: #e4ecdf;
+  background: #0c1213;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+
+#game {
+  width: 100%;
+  height: 100%;
+}
+
+canvas {
+  display: block;
+  image-rendering: pixelated;
+}
